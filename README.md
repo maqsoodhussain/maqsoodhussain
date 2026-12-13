@@ -7,11 +7,10 @@ Cryptography · Digital Signatures & Signcryption · Network Security · Applied
 
 [![Portfolio](https://img.shields.io/badge/Website-maqsoodhussain.github.io-1d4f8c?style=flat-square&logo=googlechrome&logoColor=white)](https://maqsoodhussain.github.io/)
 [![Google Scholar](https://img.shields.io/badge/Google_Scholar-Publications-4285F4?style=flat-square&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?view_op=list_works&hl=en&user=KcY96OMAAAAJ)
+[![ResearchGate](https://img.shields.io/badge/ResearchGate-Profile-00CCBB?style=flat-square&logo=researchgate&logoColor=white)](https://www.researchgate.net/profile/Maqsood-Wani-2)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0004--0337--0549-A6CE39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0009-0004-0337-0549)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/maqsoodhussainwani)
-[![Kaggle](https://img.shields.io/badge/Kaggle-Profile-20BEFF?style=flat-square&logo=kaggle&logoColor=white)](https://www.kaggle.com/maqsoodhussainwani)
-[![X](https://img.shields.io/badge/X-@__maqsoodhussain-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/_maqsoodhussain)
 [![Email](https://img.shields.io/badge/Email-Research-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:maqsoodhussain.research@gmail.com)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-Connect-25D366?style=flat-square&logo=whatsapp&logoColor=white)](https://wa.me/917889528326)
 
 </div>
 
