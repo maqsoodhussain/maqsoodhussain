@@ -74,7 +74,7 @@ My research sits at the intersection of **cryptography, network security, and ar
 #### Client Deployments
 | Client | Deliverable | Live |
 | :--- | :--- | :---: |
-| **Applause Kashmir** | Organization & Showcase Web Platform | [Visit →](https://www.applausekashmir.in/index_m.html) |
+| **Applause Kashmir** | Organization & Showcase Web Platform | [Visit →](https://www.applausekashmir.in) |
 | **Pursukoon Villa** | Hospitality Web Platform | [Visit →](https://pursukoonvilla.in) |
 | **WCW Society** | Women & Children Welfare Society Website | [Visit →](https://maqsoodhussain.github.io/wcwsociety/index_m.html) |
 | **Stress Out Tours** | Travel & Tourism Web Platform | [Visit →](https://maqsoodhussain.github.io/stressouttours/index_m.html) |
