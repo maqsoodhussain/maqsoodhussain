@@ -34,9 +34,9 @@ My research sits at the intersection of **cryptography, network security, and ar
 
 ### Publications
 
-**1. Attack-Type-Aware Dynamic Bayesian Defense: A Three-Level Non-Zero-Sum Game for Brute-Force and SQL Injection Attacks** *(2026)*  
+**1. Attack-Type-Aware Dynamic Bayesian Defense: A Three-Level Non-Zero-Sum Game for Brute-Force and SQL Injection Attacks** *(Accepted, Nov 2026)*  
 **Maqsood Hussain Wani**, Burhan Ul Islam Khan, Miss Laiha Mat Kiah, Dwi Sudarno Putra, Mesith Chaimanee, A. Kamsin, Harprith Kaur  
-*Journal of King Saud University – Computer and Information Sciences* (Springer) · `Q1` · `SCIE (Web of Science)` · `Scopus`  
+*Journal of King Saud University – Computer and Information Sciences* (Springer) · `Accepted (Nov 2026)` · `Q1` · `SCIE (Web of Science)` · `Scopus`  
 > Proposes a family-conditioned three-level non-zero-sum stage game with Bayesian belief updating to defend against brute-force and SQL injection attacks.  
 > 🔗 [DOI: 10.21203/rs.3.rs-11092788/v1](https://doi.org/10.21203/rs.3.rs-11092788/v1) · [Journal](https://link.springer.com/journal/44443) · [Google Scholar](https://scholar.google.com/citations?view_op=list_works&hl=en&user=KcY96OMAAAAJ)
 
